@@ -70,3 +70,58 @@ Ordene las siguientes etapas según corresponda  Diseño
 - Ingeniería de requerimientos
 ---
 R: ingieneria de requerimientos, diseño, codificación, prueba y despliegue
+
+- Luego responder:
+  * ¿Qué problema puede surgir si hay un error en una etapa inicial?
+    
+    R: Como cada fase depende completamente de la anterior, si hay un fallo en la etapa inicial, ese error se arrastra a todas las demás etapas.
+    
+  * ¿Por qué este modelo puede ser problemático cuando los requerimientos cambian?
+
+    R: Este modelo es problemático cuando los requerimientos cambian porque afecta a todas las etapas
+
+### Actividad 4
+Complete la siguiente tabla.
+| Modelo      | Característica principal | Cuándo conviene usarlo |
+| ----------- | ------------------------ | ---------------------- |
+| Cascada     | Proceso secuencial por etapas, sin retrocesos                         |   Cuando los requisitos están bien definidos y no se esperan cambios                     |
+| Incremental |   El sistema se desarrolla en partes (incrementos) funcionales                       |  Cuando se quiere entregar valor rápidamente y dividir el proyecto en módulos                      |
+| Prototipos  |  Se crean versiones preliminares para entender mejor los requisitos   |   Cuando los requisitos no están claros o el cliente no sabe exactamente lo que quiere     |
+| Espiral     |  Desarrollo rápido usando herramientas y componentes reutilizables |  En proyectos grandes, complejos y con alto nivel de incertidumbre   |
+| RAD         |   Desarrollo rápido usando herramientas y componentes reutilizable |  Cuando se necesita desarrollar el sistema en poco tiempo y con requisitos bien acotados   |
+
+- Responder:
+  - ¿Qué modelo es más adecuado cuando existen muchos riesgos en el proyecto?
+  El modelo más adecuado cuando existen muchos riesgos es el modelo espiral.
+  - ¿Qué modelo ayuda a comprender mejor los requerimientos del usuario?
+    El modelo que mejor ayuda a comprender los requerimientos del usuario es el modelo de prototipos.
+    
+### Actividad 5 – Caso práctico
+Una empresa quiere desarrollar un sistema de ventas para un pequeño comercio.
+
+**Características del proyecto:**
+- Sistema relativamente pequeño
+- Pocos usuarios
+- Requerimientos claros
+- Tiempo limitado
+
+**Preguntas**
+
+- ¿Qué modelo de desarrollo recomendaría? 
+
+  R: Para el sistema de ventas de un pequeño comercia Recomendaria el modelo RAD
+- Justifique su respuesta.
+
+  R: El proyecto es pequeño y los requisitos son claros. Hay pocos usuarios y tiempo limitado. Permite un desarrollo rápido usando componentes reutilizables y entregas tempranas.
+- ¿Qué etapas principales tendría el desarrollo?
+
+  R: las etapas principales del desarrollo serian ingeniería en requerimientos, diseño, codificación (RAD), prueba (RAD), despliegue.
+
+### Actividad 7 – Verdadero o Falso
+Indique si las siguientes afirmaciones son Verdaderas (V) o Falsas (F). ***marcar con x la verdaderas, dejar en blanco las falsas***
+
+1. [ ] El modelo en cascada permite cambios constantes en los requerimientos.
+2. [x] El modelo incremental entrega el sistema en varias versiones.
+3. [x] Un prototipo se utiliza para comprender mejor los requerimientos.
+4. [x] El modelo RAD busca reducir los tiempos de desarrollo.
+5. [x] El modelo en espiral incorpora el análisis de riesgos.
